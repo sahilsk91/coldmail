@@ -1,0 +1,9 @@
+[project]
+name = "coldmail"
+version = "1.0.0"
+description = "Self-hosted cold email outreach system"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+coldmail = "app.main_cli:app"
