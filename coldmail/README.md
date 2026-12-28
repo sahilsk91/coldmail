@@ -4,7 +4,7 @@ Self-hosted cold email outreach with inbox rotation, a warmup ramp, reply detect
 
 I built this because hosted outreach tools charge per seat, hold your sending credentials, and treat deliverability like magic. Here the database is SQLite, the credentials are encrypted with Fernet, and you can read every line of the send loop.
 
-## What it actually does
+## What it does
 
 `coldmail/backend/app/main_cli.py` is the Typer CLI. `coldmail/backend/app/services/` holds the scheduler, warmup engine, and IMAP reply detector. `coldmail/frontend` is a Vite + React dashboard on port 5173 talking to the FastAPI backend on 8000.
 
@@ -50,7 +50,7 @@ coldmail campaign stats 1
 coldmail run
 ```
 
-`coldmail run` is the daemon that drains the send queue and polls IMAP for replies. Everything else just writes state to SQLite.
+`coldmail run` is the daemon that drains the send queue and polls IMAP for replies. Everything else writes state to SQLite.
 
 ## Config
 
